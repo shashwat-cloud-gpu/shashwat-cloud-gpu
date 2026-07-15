@@ -1,5 +1,4 @@
-## Hi there 👋
-# I am Shashwat Chaurasia
+## Hi I am Shashwat Chaurasia 👋
 **Material Science & Engineering @ IIT Kanpur | Open-Source Builder | AI/ML Enthusiast**
 
 I build tools, simulate mechanics, and I am actively pivoting my focus into Artificial Intelligence and Machine Learning. I don't just want to use models; I want to understand their underlying architecture and contribute to the open-source ecosystems that power them.
