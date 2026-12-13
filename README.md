@@ -1,16 +1,23 @@
-## Hi I am Shashwat Chaurasia 👋
-**Material Science & Engineering @ IIT Kanpur | Open-Source Builder | AI/ML Enthusiast**
+# Shashwat Chaurasia
 
-I build tools, simulate mechanics, and I am actively pivoting my focus into Artificial Intelligence and Machine Learning. I don't just want to use models; I want to understand their underlying architecture and contribute to the open-source ecosystems that power them.
+MSE undergrad at IIT Kanpur. I build random tools to fix things that annoy me, dig into ML from the math up, and spend way too many hours at 2 AM tweaking Linux configs and writing code.
 
-### 🧠 The Mission
-* **What I'm doing:** Transitioning my analytical background in Material Science into scalable ML engineering. 
-* **What I'm looking for:** Open-source AI/ML projects that demand rapid learning. If your repository has complex problems and you need a contributor who will relentlessly learn on the fly to solve them, I want in.
-* **What I've built:** I have a track record of programming custom browser utilities—like a PDF dark mode extension for Edge—and developing interactive HTML canvas physics engine simulations.
+### Stuff I've shipped
+- **PokieeR**: a multiplayer Texas Hold'em web app with a 3D table, AI bots, and live chat.
+- Custom Chromium extensions I wrote for myself: a dark-mode PDF.js viewer, a study distraction blocker, and an exam score exporter.
+- Frontend work on the Udghosh (IITK sports fest) web team, HTML canvas physics sims, and a few Arduino/ESP32 hardware experiments.
 
-### 🏎 Beyond the Terminal
-When I am not hunting down bugs or studying ML documentation, I am:
-* Analyzing Formula 1 racing dynamics, specifically the strategic and manufacturing differences between works teams and customer teams.
-* Powering my coding sessions with meticulously measured, custom-brewed 500ml servings of iced lemon tea.
+### Working on / learning
+- ML fundamentals from scratch (linear algebra, numerical conditioning, PyTorch) because calling `.fit()` without knowing what happens underneath feels useless.
+- Getting fast in C, grinding Codeforces, and building EV/game-theory bots for poker and trading.
+- Rocketry control work with RaSET (Thrust Vector Control and solid motor burn modeling).
 
-**Let's build.** If you have an open-source project where learning is a prerequisite for contributing, point me to your issue tracker.
+### What I want to build
+- Small neural nets and training loops from scratch to see where the math actually breaks.
+- Imperfect-information game agents and market-sim bots.
+- Physics/control simulations and fast, no-bloat utilities (browser extensions, CLI tools, whatever scratches an itch).
+
+### Away from the terminal
+F1 nerd (Max Verstappen fan, mostly here for the works-vs-customer engine politics), football, cricket, and story/racing games on a controller. Fueled by coffee and iced lemon tea.
+
+If you're building something interesting in ML, quant, or systems and want another pair of hands, reach out.
